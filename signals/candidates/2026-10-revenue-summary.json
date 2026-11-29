@@ -7,14 +7,14 @@
       "market": "上市",
       "count": 1091,
       "retries": 0,
-      "timestamp": "2026-11-28T20:00:06.747817"
+      "timestamp": "2026-11-29T20:00:07.425906"
     },
     {
       "source": "TPEx T187AP05",
       "market": "上櫃",
       "count": 0,
       "retries": 3,
-      "timestamp": "2026-11-28T20:00:06.747817"
+      "timestamp": "2026-11-29T20:00:07.425906"
     }
   ]
 }
