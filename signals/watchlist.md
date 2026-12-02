@@ -1,3 +1,3 @@
-# Watchlist — 2026-12-02
+# Watchlist — 2026-12-03
 
 *No thesis candidates currently.*
